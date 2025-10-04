@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Confess</title>
+<style>
+  body {
+    background: #ffe6f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+  }
+  h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: #ff6f91;
+    margin-bottom: 0.5rem;
+  }
+  .heart {
+    font-size: 4rem;
+    color: #ff6f91;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  button {
+    background-color: #ff6f91;
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 2rem;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #ff4c6d;
+  }
+  #confession {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    max-width: 400px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+  }
+  #confession.show {
+    opacity: 1;
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="heart">❤️</div>
+  <h1>Hai Nadine!</h1>
+  <button id="revealBtn">Click disini ya, Nadine!</button>
+  <p id="confession">Hai, selamat pagi cantik. Aku disini mau bilang kalo aku suka sama kamu. Aku tau kita berdua punya masa lalu yang ga enak, tapi aku harap kali ini dengan kita yang udah dewasa kita bisa ngejalanin hubungan ini dengan baik. Aku ga bakal minta banyak sama kamu, aku cuma minta kamu buat setia dan jujur sama aku aja. You make my world brighter just by being in it. Kalo kamu siap, kamu mau jadi pacar aku? Kirim jawabannya lewat chat ya!</p>
+
+  <script>
+    const btn = document.getElementById('revealBtn');
+    const confession = document.getElementById('confession');
+
+    btn.addEventListener('click', () => {
+      confession.classList.add('show');
+      btn.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
